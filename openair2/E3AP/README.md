@@ -100,7 +100,7 @@ asn1c runtime private, so the runtime the gNB exports (`-rdynamic`) is never cal
 
 `uring` is the POSIX wire (the same single endpoint, the same framing) carried by io_uring instead of
 plain system calls, so a gNB on `uring` serves a dApp on `posix` and the other way round. It needs a
-libe3 0.7.0 or later built with liburing and a kernel that allows io_uring (Linux 5.11 or later, and not a container
+libe3 0.7.2 or later built with liburing and a kernel that allows io_uring (Linux 5.11 or later, and not a container
 under Docker's default seccomp profile); the agent refuses to start without it, with the reason in the log.
 Ring options are libe3's `LIBE3_URING_*` environment variables (libe3's `docs/connectors/uring.md`).
 
